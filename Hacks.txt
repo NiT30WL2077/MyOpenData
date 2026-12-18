@@ -1,14 +1,14 @@
 Cyberpunk 2077
 
-Archives auslesen
+Archives in MO2 auslesen (via Powershell)
 
 1) Detailliert
 Get-ChildItem -Path "C:\Games\PunkCity\mods" -Recurse -Filter *.archive |
 >>   Sort-Object Name |
 >>   Select-Object Name, @{N='Mod';E={$_.FullName -replace '.*\\mods\\','' -replace '\\archive\\.*',''}}, FullName |
->>   Export-Csv -Path "C:\Games\PunkCity\archive_liste.txt" -Encoding UTF8 -Delimiter "`t"
+>>   Export-Csv -Path "C:\Games\PunkCity\archive_liste.txt" -Encoding UTF8 -Delimiter "\`t"
 
-2) Archivnamen (Powershell)
+2) Archivnamen
 Get-ChildItem -Path "C:\Games\PunkCity\mods" -Recurse -Filter *.archive |
 >>   Sort-Object Name |
 >>   ForEach-Object { $_.Name } |
