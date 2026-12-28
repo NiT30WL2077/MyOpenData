@@ -6,7 +6,7 @@ ich sammel hier meine Projekte, Dateien und Anleitungen. Zuallererst für mich. 
 
 # [ 01 // CYBERPUNK 2077 ]
 
-## [ // Punk City by Rei ]
+## [ // Punk City *by Rei* ]
 
 Eaque voluptatum nisi corrupti ad et. Dignissimos recusandae nemo vel in doloribus eos. Distinctio dolor corporis et sed officia. Similique alias vero officiis rerum sed laborum.
 
