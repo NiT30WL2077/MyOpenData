@@ -1,17 +1,18 @@
 # MyOpenData
 
 Hallöchen,
-Ich sammel hier meine Projekte, Dateien und Anleitungen. Zuallererst für mich. Aber vielleicht ist ja auch für dich was dabei.
+
+ich sammel hier meine Projekte, Dateien und Anleitungen. Zuallererst für mich. Aber vielleicht ist ja auch für dich was dabei.
 
 ## [ 01 // CYBERPUNK 2077 ]
 
-### [ Punk City ]
+### [ Punk City by Rei ]
 
-#### > Übersetzung der Modliste [Download & Anleitung]
+#### >> Übersetzung der Modliste [Download & Anleitung]
 
-#### > Neural Rendering [Anleitung]
+#### >> Neural Rendering [Anleitung]
 
-#### > NSFW Addons [Anleitung]
+#### >> NSFW Addons [Anleitung]
 
 
 ## [ 02 // SKYRIM ]
