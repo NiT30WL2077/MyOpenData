@@ -10,8 +10,7 @@ ich sammel hier meine Projekte, Dateien und Anleitungen. Zuallererst für mich. 
 
 #### [ // Übersetzung der Modliste ]
 
-##### 》》 Version 3.2.1 - AIO:
-*Testphase der einzelnen Bereiche*
+##### 》》Punk City 3.2.1 - German AIO 1.0
 
 #### >> Neural Rendering [Anleitung]
 
